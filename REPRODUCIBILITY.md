@@ -20,7 +20,7 @@ analysis code, software record, reported figures, and nonrestricted supporting t
 | Main comparison | `32_level_vs_improvement.R`, `33_fig_level_vs_improv.R` | Symmetric mortality-level and improvement comparison and Figure 1 |
 | Exposure thresholds | `31_large_county_signal.R`, `37_nested_cv_and_figures.R` | Reliability and cross-validated performance by county size and Figure 2 |
 | Robustness and transfer | `34_robustness_battery.R`, `35_sex_and_covid.R`, `40_reviewer_response.R` | Spatial, sex, COVID-window, ablation, historical-persistence, and temporal-transfer checks |
-| Operational model | `41_operational_restricted.R` | Protected-characteristic-free county adjustment file and Figures 3--4 |
+| Operational model | `41_operational_restricted.R` | Protected-characteristic-free county adjustment file and Figures 4--5 |
 | Appendix analyses | `23_age_drivers_adjusted.R`, `42_decile_appendix.R` | Age-specific and socioeconomic-decile exhibits |
 | Reproducibility files | `38_reproducibility_bundle.R` | County-derived analysis file, subject to release permission |
 
