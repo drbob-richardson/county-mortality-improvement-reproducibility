@@ -1,0 +1,40 @@
+dag {
+A
+Beh
+D
+E
+H
+HC [latent]
+IndMix
+M [outcome]
+Mig [latent]
+Nat
+Pol
+U [exposure]
+Wcomp
+Z
+A -> M
+A -> U
+Beh -> M
+D -> E
+D -> H
+D -> M
+D -> U
+E -> M
+E -> U
+H -> M
+HC -> M
+HC -> U
+IndMix -> U
+IndMix -> Z
+M -> Wcomp
+Mig -> M
+Mig -> Wcomp
+Nat -> Z
+Pol -> M
+U -> Beh
+U -> H
+U -> M
+U -> Pol
+Z -> U
+}

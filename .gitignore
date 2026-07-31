@@ -1,0 +1,35 @@
+.DS_Store
+.Rhistory
+.RData
+.Ruserdata
+.Renviron
+*.Rdata
+*.rds
+*.RDS
+*.docx
+*.pdf
+*.zip
+
+# Restricted and release-pending data
+spatmort.Rdata
+data/*.csv
+data/*.rds
+data/*.RData
+!data/README.md
+
+# Downloaded sources and locally generated intermediates
+socioeconomic-demographic-covariates/
+analysis/
+raw/
+raw_data/
+restricted/
+
+# Secrets and local tooling
+.env
+.env.*
+*.pem
+*.key
+.vscode/
+.idea/
+__pycache__/
+*.py[cod]

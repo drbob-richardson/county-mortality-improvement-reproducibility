@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use these materials, please cite them as follows."
+title: "County Mortality Level and Improvement: Reproducibility Materials"
+type: software
+authors:
+  - family-names: Richardson
+    given-names: Robert
+    affiliation: Brigham Young University
+version: 1.0.0
+date-released: 2026-07-31
+repository-code: "https://github.com/drbob-richardson/county-mortality-improvement-reproducibility"
+keywords:
+  - mortality improvement
+  - county mortality
+  - actuarial science
+  - socioeconomic covariates
+  - credibility
+abstract: >-
+  Code, aggregate figures, and supporting tables for an analysis of county mortality
+  level, mortality improvement, target reliability, and exposure-dependent credibility.
